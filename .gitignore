@@ -1,0 +1,8 @@
+*.parquet
+*.parquet.part
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.tmp.xlsx
+~$*.docx
+~$*.xlsx
