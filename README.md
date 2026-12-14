@@ -9,10 +9,21 @@
 | [`01_lam_sach_du_lieu.ipynb`](01_lam_sach_du_lieu.ipynb) | Khảo sát dữ liệu gốc, làm sạch và xuất Parquet sạch |
 | [`02_phan_tich_kham_pha_du_lieu.ipynb`](02_phan_tich_kham_pha_du_lieu.ipynb) | Phân tích khám phá với 12 biểu đồ và nhận xét |
 | [`03_du_doan_gia_bat_dong_san.ipynb`](03_du_doan_gia_bat_dong_san.ipynb) | Huấn luyện và đánh giá Linear Regression, Decision Tree, Random Forest và XGBoost |
+| [`index.html`](index.html) | Dashboard báo cáo và công cụ ước tính ngân sách mua nhà tại TP.HCM |
 | [`bang_kiem_tra_ban_dau.xlsx`](bang_kiem_tra_ban_dau.xlsx) | Kiểm tra độ phủ, dữ liệu thiếu và dữ liệu trùng |
 | [`bao_cao_lam_sach.xlsx`](bao_cao_lam_sach.xlsx) | Số dòng trước và sau từng quy tắc làm sạch |
 | [`bang_diem_mo_hinh.xlsx`](bang_diem_mo_hinh.xlsx) | MAE, RMSE, R², cách chia tập và cấu hình mô hình |
 | [`Bao_cao_do_an_phan_tich_du_lieu_BDS.docx`](Bao_cao_do_an_phan_tich_du_lieu_BDS.docx) | Báo cáo hoàn chỉnh, có hướng dẫn chạy chi tiết ở Phụ lục A |
+
+## Ước tính ngân sách mua nhà tại TP.HCM
+
+Mở `index.html` cùng thư mục `assets/`, rồi chọn **5. Ước tính ngân sách**. Công cụ chia TP.HCM cũ thành năm cụm, đồng thời có các cụm riêng cho Bình Dương cũ, Bà Rịa – Vũng Tàu cũ (đất liền) và Côn Đảo. Danh mục địa bàn đối chiếu dùng tên có trong dữ liệu. Phường Sài Gòn dùng mẫu Bến Nghé cũ vì dữ liệu thiếu tọa độ để tách phần Đa Kao và Nguyễn Thái Bình thuộc phường mới.
+
+Khoảng giá dùng phân vị 25% và 75% của giá rao mỗi m² trong nhóm tin cùng loại nhà, dải diện tích và địa bàn. Công cụ dùng thêm số phòng ngủ và số tầng nhà khi nhóm có ít nhất 20 tin. Ngân sách gồm khoảng giá rao ước tính cộng tỷ lệ dự phòng người dùng nhập. Kết quả dựa trên tin rao năm 2025. Sau khi chạy notebook 01, có thể tạo lại thống kê bằng lệnh dưới đây.
+
+```powershell
+python scripts/build_budget_data.py
+```
 
 ## Chuẩn bị môi trường
 
