@@ -1,0 +1,28 @@
+#buy-valuation{border:0;margin-top:10px;padding-top:8px}
+#buy-valuation section,#buy-breakdown,.dg-archive{border-top:1px solid var(--line);margin-top:20px;padding-top:20px}
+#buy-valuation h4{margin:19px 0 7px}
+#buy-valuation section h4{margin:0}
+#buy-valuation details{margin:10px 0}
+#buy-valuation summary,.dg-archive summary{font-size:13px}
+#buy-valuation .dg-kind{background:#e3f3ee;color:#126558;padding:5px 10px;border-radius:20px;font-weight:600;font-size:12px}
+.dg-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 6px}
+#buy-valuation label{display:block;font-size:12px;color:#354e62;font-weight:600;margin:4px 0}
+#buy-valuation .dg-fields input,#dec-enter input,#dec-series{font-size:14px;width:100%;display:block;margin-top:5px;background:white;font-weight:400}
+#dec-series{resize:vertical;font-family:inherit;border:1px solid var(--line);padding:10px;border-radius:8px;color:#12324c}
+#dec-duration{display:block;margin-top:5px;width:100%;max-width:220px}
+.dg-main,.dg-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;font-variant-numeric:tabular-nums}
+.dg-main{margin:14px 0 10px;padding:18px;background:#e9f6f2;color:#0b514b;border-radius:12px}
+.dg-main strong{display:block;font-size:26px;line-height:1.5}
+.dg-main>div:last-child,.dg-row>div:last-child{text-align:right}
+.dg-row{padding:10px 0;border-bottom:1px solid #e4ecef}
+#buy-valuation .dg-row small,.dg-main small{display:block}
+#buy-valuation .dg-note{background:#fff6e7;border-left:3px solid #cc8d41;padding:9px 12px;color:#75411a;margin:12px 0}
+.dg-check,.dg-inputs{padding:13px 15px;border:1px solid var(--line);border-radius:9px;margin-top:15px}
+#dec-upload{margin:7px 0;display:block;width:100%}
+#dec-clear,#dec-enter button{margin-top:8px}
+#dec-series,#buy-valuation{overflow-wrap:anywhere}
+@media(max-width:680px){
+  .dg-main{display:block}.dg-main>div:last-child{text-align:left;margin-top:10px}
+  .dg-fields{grid-template-columns:1fr;gap:5px}
+  .dg-row{align-items:start}.dg-row>div{flex:1}
+}

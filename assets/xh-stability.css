@@ -1,0 +1,93 @@
+/* Scoped to the two views of Xu hướng và cơ hội. */
+.xh-subnav .xh-pills { margin: 0; }
+.xh-view:not(.active), #xh-st-heading { display: none; }
+#xh-trends:has(#xh-stability.active) #xh-st-heading { display: block; }
+#xh-trends:has(#xh-stability.active) :is(#xh-rank-heading, #xh-sort-field) { display: none; }
+#xh-stability { --xh-hairline: 1px solid var(--border); }
+.xh-st-key, .xh-st-header, .xh-st-top, .xh-st-readout {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px;
+}
+.xh-st-key { padding: 14px 18px; font-size: 14px; }
+.xh-st-key p, .xh-st-header small, .xh-st-top, .xh-st-readout, #xh-st-rest {
+  font-size: 12px; color: var(--muted); font-weight: 400;
+}
+.xh-st-key p { margin-top: 4px; }
+.xh-st-key label { cursor: pointer; font-size: 13px; font-weight: 600; }
+.xh-st-key input { vertical-align: middle; accent-color: var(--primary); width: 16px; height: 16px; }
+#xh-st-warning { margin-top: 12px; background: var(--soft-orange); color: #803a19; padding: 12px 16px; font-size: 13px; border-radius: 10px; }
+.xh-st-block { margin-top: 16px; }
+.xh-st-A { --xh-group: #2E9E6B; --xh-dark: #116746; }
+.xh-st-B { --xh-group: #F5A623; --xh-dark: #8d5200; }
+.xh-st-C { --xh-group: #D64545; --xh-dark: #a92929; }
+.xh-st-header { border-bottom: var(--xh-hairline); padding: 12px 18px; }
+.xh-st-header h3 { display: flex; align-items: center; gap: 10px; font-size: 16px; }
+.xh-st-header h3 span {
+  display: grid; place-items: center; border-radius: 8px; width: 30px; height: 30px;
+  color: var(--xh-dark); background: color-mix(in srgb,var(--xh-group) 16%,white);
+}
+.xh-st-header b { color: var(--xh-dark); font-size: 13px; }
+.xh-st-pair { display: grid; grid-template-columns: minmax(0, 46fr) minmax(0,54fr); }
+.xh-st-pair figure { display: flex; flex-direction: column; padding: 15px 20px; min-width: 0; }
+.xh-st-pair figure + figure { border-left: var(--xh-hairline); }
+.xh-st-top { margin-bottom: 10px; }
+.xh-st-top strong { color: var(--ink); font-size: 13px; }
+.xh-st-marker::before { content: ""; display: inline-block; height: 12px; margin-right: 6px; border-left: 2px dashed var(--ink); vertical-align: middle; }
+.xh-st-bars { list-style: none; }
+.xh-st-bars li { display: grid; grid-template-columns: 148px minmax(0,1fr) 68px; gap: 8px; align-items: center; min-height: 44px; }
+.xh-st-name { font-size: 13px; font-weight: 600; }
+.xh-st-name small, .xh-st-number small { display: block; color: var(--muted); font-size: 11px; font-weight: 400; }
+.xh-st-number { text-align: right; font-weight: 600; font-size: 13px; color: var(--xh-dark); }
+.xh-st-track { position: relative; height: 14px; border-radius: 3px; background: #f0f4f7; }
+.xh-st-track i { position: absolute; top: 0; bottom: 0; background: var(--xh-group); border-radius: 3px; }
+.xh-st-track::before, .xh-st-track::after { content: ""; position: absolute; }
+.xh-st-track::before { left: var(--xh-base); inset-block: -3px; border-left: 1px solid #8295a4; }
+.xh-st-track::after { left: var(--xh-mid); inset-block: -15px; border-left: 1.5px dashed var(--ink); }
+.xh-st-more { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.xh-st-chart { margin: 8px 12px 28px 34px; height: 180px; position: relative; cursor: crosshair; }
+.xh-st-chart svg { display: block; height: 100%; width: 100%; overflow: visible; }
+.xh-st-chart :is(path,line) { fill: none; vector-effect: non-scaling-stroke; }
+.xh-st-grid { stroke: #dfe7ee; }
+.xh-st-grid.xh-st-start { stroke: #9badbc; stroke-width: 1.5; }
+.xh-st-line { stroke: var(--xh-group); stroke-opacity: .32; stroke-width: 1.45; }
+.xh-st-median { stroke: var(--xh-group); stroke-width: 3.3; stroke-linejoin: round; }
+.xh-st-fit { stroke: #243d55; stroke-width: 1.7; stroke-dasharray: 6 4; }
+.xh-st-y, .xh-st-x { position: absolute; font-size: 11px; color: var(--muted); white-space: nowrap; pointer-events: none; }
+.xh-st-y { right: calc(100% + 7px); transform: translateY(-50%); }
+.xh-st-x { top: calc(100% + 7px); transform: translateX(-50%); }
+.xh-st-cursor { position: absolute; inset-block: 0; border-left: 1px solid #52677765; pointer-events: none; }
+.xh-st-dot { position: absolute; transform: translate(-50%,-50%); width: 10px; height: 10px; border-radius: 50%; border: 2px solid white; background: var(--xh-group); box-shadow: 0 0 0 1px var(--xh-dark); pointer-events: none; }
+.xh-st-readout { padding: 6px 10px; background: var(--bg); border-radius: 6px; font-variant-numeric: tabular-nums; gap: 4px 8px; }
+.xh-st-readout b { color: var(--xh-dark); }
+.xh-st-swatch::before { content: ""; display: inline-block; width: 20px; margin: 0 5px 3px 0; border-top: 3px solid var(--xh-group); }
+.xh-st-swatch + .xh-st-swatch::before { border-top: 2px dashed var(--ink); }
+.xh-st-pair figcaption { margin-top: auto; }
+#xh-stability .xh-st-pair figcaption { padding: 12px 0 0; font-size: 12px; line-height: 1.6; }
+.xh-st-pair figcaption p + p { margin-top: 4px; color: var(--ink); }
+.xh-st-block details { border-top: var(--xh-hairline); padding: 11px 18px; }
+.xh-st-block summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--primary); }
+.xh-st-table { overflow: auto; margin-top: 10px; }
+.xh-st-table table { font-size: 12px; white-space: nowrap; }
+.xh-st-table :is(td,th):not(:first-child) { text-align: right; }
+.xh-st-table th { text-transform: none; letter-spacing: normal; }
+.xh-st-lacking { padding: 12px 18px; color: var(--muted); font-size: 13px; }
+#xh-st-rest { padding: 12px 2px 0; font-size: 13px; }
+@media (max-width: 940px) {
+  .xh-st-pair { grid-template-columns: minmax(0,1fr); }
+  .xh-st-pair figure + figure { border-left: 0; border-top: var(--xh-hairline); }
+}
+@media (max-width: 640px) {
+  #xh-trends:has(#xh-stability.active) .xh-controls label:first-child { grid-column: auto; }
+  .xh-subnav .xh-pills { width: 100%; }
+  .xh-st-key, .xh-st-header, .xh-st-pair figure, .xh-st-block details { padding: 12px; }
+  .xh-st-top { font-size: 11px; }
+  .xh-st-bars li { grid-template-columns: 103px minmax(0,1fr) 63px; gap: 5px; min-height: 44px; }
+  .xh-st-name, .xh-st-number { font-size: 12px; }
+  .xh-st-name small, .xh-st-number small { font-size: 10px; }
+  .xh-st-readout { font-size: 11px; }
+  .xh-st-chart { height: 165px; }
+  .xh-st-header h3 { font-size: 15px; }
+}
+@media print {
+  #xh-stability .xh-st-block { break-inside: avoid; print-color-adjust: exact; }
+  .xh-st-chart { height: 145px; }
+}

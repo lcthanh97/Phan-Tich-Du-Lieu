@@ -1,0 +1,94 @@
+#nav-buy{color:#086660}
+.nav .tab-btn{padding-inline:13px}
+#tab-buy{--pine:#096960;--faint:#e1f1ee;--line:#d8e3e7;font-size:14px;scroll-margin-top:65px}
+#tab-buy [hidden]{display:none!important}
+#tab-buy h2{letter-spacing:-.7px;font-size:25px}
+#tab-buy h3{font-size:18px;letter-spacing:-.35px}
+#tab-buy h4{font-size:16px}
+#tab-buy p,#tab-buy small{color:#506575;font-size:13px;line-height:1.65;margin:5px 0}
+#tab-buy small{font-size:12px}
+#tab-buy a{color:#006765;text-underline-offset:3px;font-size:12px}
+.buy-intro,.buy-info-top,#buy-examples{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.buy-intro{margin-bottom:18px}
+.buy-layout{display:grid;grid-template-columns:minmax(310px, .84fr) minmax(0,2.16fr);gap:22px;align-items:start}
+#buy-form,#buy-summary,#buy-alternatives:not(:empty),#buy-list:not(:empty),#buy-info article,.buy-method{border:1px solid var(--line);padding:21px;background:white;box-shadow:0 2px 8px #12384708;border-radius:15px;margin-bottom:16px}
+#tab-buy :is(button,input,select){font:inherit;color:inherit;min-width:0;background:white;border:1px solid #c8d9df;border-radius:8px;padding:10px;max-width:100%}
+#tab-buy :is(button,summary,select){cursor:pointer}
+#tab-buy button{color:var(--pine);font-size:13px;font-weight:600}
+#tab-buy button:hover{background:#ecf7f4;border-color:#68a79d}
+#tab-buy :focus-visible{outline:3px solid #d28538;outline-offset:2px}
+#buy-form label{display:block;font-size:12px;font-weight:600;color:#355164;margin-top:15px;min-width:0}
+#buy-form :is(input,select){width:100%;font-weight:400;display:block;height:42px;margin-top:5px;font-size:14px;color:#183547}
+.buy-fields{display:grid;gap:10px;grid-template-columns:1.2fr 1fr}
+#tab-buy #buy-limit{color:var(--pine);font-weight:600;margin-top:9px}
+#tab-buy #buy-go{border:0;background:var(--pine);color:white;display:block;width:100%;font-size:15px;padding:13px;margin-top:20px}
+#tab-buy #buy-go:hover{background:#034f48}
+#tab-buy #buy-reset{display:block;margin:7px auto -10px;border:none}
+#tab-buy #buy-summary{background:linear-gradient(108deg,#12324c,#115d63);color:white;border:0;scroll-margin-top:70px;padding:23px 25px}
+.buy-kicker{color:#afe3dd;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+#tab-buy #buy-summary h3{font-size:25px}
+#tab-buy #buy-summary :is(p,small){color:#deeeee}
+.buy-metrics,.buy-period{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px;font-size:13px;line-height:1.6}
+.buy-metrics{border-top:1px solid #ffffff40;padding-top:15px;color:#cde5e5}
+.buy-metrics b,.buy-period b{display:block;font-size:clamp(17px,1.6vw,23px);letter-spacing:-.4px;color:white;font-variant-numeric:tabular-nums}
+.buy-suggest{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:10px;margin:13px 0 8px}
+#tab-buy .buy-suggest button{background:#f1f8f6;border-color:#d5e9e3;text-align:left;padding:12px 16px;font-weight:400;color:#3e5c62}
+#tab-buy .buy-suggest button:hover{border-color:var(--pine)}
+.buy-suggest b{display:block;margin:3px 0;font-size:16px;color:#046a60}
+.buy-row{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:8px;align-items:center;text-align:left;width:100%;font-variant-numeric:tabular-nums}
+#tab-buy .buy-row{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 10px;color:var(--ink);overflow-wrap:anywhere}
+#tab-buy .buy-head{font-size:12px;color:var(--muted);font-weight:500}
+#tab-buy .buy-row small{display:block;font-weight:400;margin:2px 0}
+#tab-buy .buy-row[aria-pressed=true]{background:#e4f3ef;box-shadow:inset 3px 0 var(--pine)}
+#buy-more{margin-top:12px}
+#buy-info{scroll-margin-top:70px}
+.buy-mini>div{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;font-size:13px;padding:9px 0;border-bottom:1px solid #e5edef}
+.buy-mini span{text-align:right}
+#buy-trend,#buy-water,#buy-valuation,#buy-nearby,#buy-news{padding-top:20px;margin-top:20px;border-top:1px solid var(--line);scroll-margin-top:72px}
+#out-buttons,.buy-jumps,#near-form,.look-links,#near-hits{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:12px 0}
+#tab-buy .buy-jumps{margin-bottom:0;color:#effffa;font-size:13px}
+#tab-buy .buy-jumps span{margin-right:auto}
+#tab-buy .buy-jumps button{background:#ffffff12;color:white;padding:7px 11px;border-color:#ffffff55}
+#tab-buy .buy-jumps button:hover{background:#ffffff2a}
+#tab-buy #out-buttons button[aria-pressed=true],#tab-buy #near-form button:first-of-type{background:var(--pine);color:white;border-color:var(--pine)}
+#out-panel:not(:empty){background:#f7fafb;border-radius:12px;padding:16px;margin-top:12px}
+.out-chart{display:block;max-width:650px;width:100%;margin:15px auto 5px;font:12px system-ui;fill:#40566a}
+.out-seq,.near-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;color:#465c6a;font-size:13px}
+.out-seq span,.near-cards>div{background:#f3f7fa;border-radius:8px;padding:10px}
+.out-seq b,.near-cards b{display:block;color:#12324c;font-size:18px}
+.near-cards>div{border-top:3px solid}
+.near-cards b{font-size:25px}
+#near-input{flex:1 1 245px}
+#near-hits:empty,#near-status:empty{display:none}
+#tab-buy #near-hits p{width:100%;margin:0}
+#tab-buy #near-hits button{text-align:left;flex:1 1 185px}
+#tab-buy #near-hits small{display:block;margin:2px 0;font-weight:400}
+#near-map{height:340px;isolation:isolate;border-radius:10px;background:#e1ecef}
+#near-map .leaflet-container{font:12px system-ui}
+#tab-buy #near-map .leaflet-control-zoom a{font-size:20px}
+#near-answer details,#out-panel details{margin:10px 0;font-size:13px}
+.near-item,.news-row{padding:9px 0;border-bottom:1px solid #e1e9e9}
+.near-item{display:flex;justify-content:space-between;gap:10px;font-variant-numeric:tabular-nums}
+.near-item span{white-space:nowrap}
+#tab-buy .news-row a{display:block;font-weight:600;font-size:14px;line-height:1.6;text-decoration:none}
+#tab-buy .news-row a:hover{text-decoration:underline}
+#tab-buy .look-links a{border-radius:15px;background:#e6f3ef;padding:7px 11px;text-decoration:none;font-weight:600}
+@media(max-width:620px){
+  .near-cards,.out-seq{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #tab-buy .buy-jumps span{width:100%}
+  #tab-buy .buy-jumps button{font-size:12px;padding:7px}
+  #out-panel:not(:empty){padding:10px}
+  .out-chart{font-size:15px}
+}
+#buy-trend label{font-size:12px}
+.buy-period{background:#f2f6fa;color:#486375;border-radius:10px;padding:15px;margin-bottom:10px}
+.buy-period b{color:#18394e}
+.buy-warning{background:#fff4df;color:#803f19;border-left:3px solid #d6923d;padding:12px 15px;font-size:13px;margin:12px 0;line-height:1.6}
+.buy-event{padding:14px 0;border-bottom:1px solid var(--line)}
+.buy-event span{margin-left:10px;color:#774017;background:#fff2dd;padding:3px 7px;border-radius:5px;font-size:12px}
+#tab-buy summary{color:var(--pine);font-weight:600}
+#buy-water details{margin:14px 0}
+#tab-buy .buy-method p{margin-top:12px}
+@media(max-width:920px){.buy-layout{grid-template-columns:1fr;gap:0}.buy-intro{gap:6px}#buy-examples{justify-content:start}#tab-buy #buy-summary{padding:19px}}
+@media(max-width:600px){#tab-buy h2{font-size:21px}#tab-buy article,#tab-buy #buy-alternatives,#tab-buy #buy-list{padding:13px}.buy-metrics,.buy-period{grid-template-columns:1fr;gap:5px}.buy-metrics div,.buy-period div{display:flex;justify-content:space-between;gap:4px;align-items:center}.buy-period b{font-size:14px}.buy-row{grid-template-columns:1fr 1fr}#tab-buy .buy-head{display:none}#tab-buy .buy-row span:last-child:before{content:"Địa bàn · ";font-weight:400}.buy-mini>div{grid-template-columns:1fr 1fr}.buy-mini span{text-align:left}#buy-examples{gap:5px}#tab-buy #buy-examples button{font-size:12px;padding:8px}}
+@media print{.buy-layout{display:block}#buy-form,#buy-examples,#buy-more{display:none}#tab-buy{print-color-adjust:exact}.buy-row,.buy-event,.buy-period{break-inside:avoid}}
